@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-jsf2-pf-pfm-juin-2012/ejemplo-de-aplicacion-04-rdvmedecins-pf-spring.html">
+        <link rel="canonical" href="https://stahe.github.io/es-jsf2-pf-pfm-juin-2012/aplicacion-ejemplo-04-rdvmedecins-pf-spring.html">
       
       
         <link rel="prev" href="aplicacion-de-ejemplo-03-rdvmedecins-pf-ejb.html">
       
       
-        <link rel="next" href="introduccion-a-primefaces-mobile.html">
+        <link rel="next" href="introduccion-a-primefaces-movil.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>7. Ejemplo de aplicación-04: rdvmedecins-pf-spring - Introducción a Java Server Faces, PrimeFaces y PrimeFaces Mobile a través de ejemplos</title>
+        <title>7. Aplicación ejemplo-04: rdvmedecins-pf-spring - Introducción a Java Server Faces, PrimeFaces y PrimeFaces Mobile a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#7-ejemplo-de-aplicacion-04-rdvmedecins-pf-spring" class="md-skip">
+        <a href="#7-aplicacion-ejemplo-04-rdvmedecins-pf-spring" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              7. Ejemplo de aplicación-04: rdvmedecins-pf-spring
+              7. Aplicación ejemplo-04: rdvmedecins-pf-spring
             
           </span>
         </div>
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacion-de-ejemplo---01-rdvmedecins-jsf2-ejb.html" class="md-nav__link">
+      <a href="ejemplo-de-aplicacion---01-rdvmedecins-jsf2-ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Aplicación de ejemplo – 01: rdvmedecins-jsf2-ejb
+    3. Ejemplo de aplicación – 01: rdvmedecins-jsf2-ejb
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introduccion-a-la-biblioteca-de-componentes-de-primefaces.html" class="md-nav__link">
+      <a href="introduccion-a-la-biblioteca-de-componentes-primefaces.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Introducción a la biblioteca de componentes de PrimeFaces
+    5. Introducción a la biblioteca de componentes PrimeFaces
   
 
     
@@ -481,7 +483,7 @@
   <span class="md-ellipsis">
     
   
-    7. Ejemplo de aplicación-04: rdvmedecins-pf-spring
+    7. Aplicación ejemplo-04: rdvmedecins-pf-spring
   
 
     
@@ -492,14 +494,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="ejemplo-de-aplicacion-04-rdvmedecins-pf-spring.html" class="md-nav__link md-nav__link--active">
+      <a href="aplicacion-ejemplo-04-rdvmedecins-pf-spring.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Ejemplo de aplicación-04: rdvmedecins-pf-spring
+    7. Aplicación ejemplo-04: rdvmedecins-pf-spring
   
 
     
@@ -525,10 +527,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#71-portabilidad" class="md-nav__link">
+  <a href="#71-la-migracion" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7.1. Portabilidad
+        7.1. La migración
       
     </span>
   </a>
@@ -572,14 +574,14 @@
   
   
     <li class="md-nav__item">
-      <a href="introduccion-a-primefaces-mobile.html" class="md-nav__link">
+      <a href="introduccion-a-primefaces-movil.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Introducción a PrimeFaces Mobile
+    8. Introducción a Primefaces móvil
   
 
     
@@ -626,14 +628,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejemplo-de-aplicacion-06-rdvmedecins-pfm-spring.html" class="md-nav__link">
+      <a href="aplicacion-ejemplo-06-rdvmedecins-pfm-spring.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Ejemplo de aplicación-06: rdvmedecins-pfm-spring
+    10. Aplicación ejemplo-06: rdvmedecins-pfm-spring
   
 
     
@@ -690,48 +692,48 @@
 
 
 
-<p><a id="refheading10512310005176"></a></p>
-<h1 id="7-ejemplo-de-aplicacion-04-rdvmedecins-pf-spring">7. <span style="color: #365f91">Ejemplo de aplicación-04: rdvmedecins-pf-spring</span></h1>
-<p><a id="refheading10512510005176"></a></p>
-<h2 id="71-portabilidad">7.1. <span style="color: #4f81bd">Portabilidad</span></h2>
-<p><span style="color: #000000">Ahora vamos a portar la aplicación anterior a un entorno Spring/Tomcat:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004EC00000114C474DB74.png" width="630" height="138" style="display:inline-block; margin:4px;width:16.669cm;height:3.651cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EC00000114C474DB74.png" /></td></tr></table>
+<p><span id="refheading10512310005176" name="refheading10512310005176" class="odt-bookmark-anchor"></span></p>
+<h1 id="7-aplicacion-ejemplo-04-rdvmedecins-pf-spring">7. <span style="color: #365f91">Aplicación ejemplo-04: rdvmedecins-pf-spring</span></h1>
+<p><span id="refheading10512510005176" name="refheading10512510005176" class="odt-bookmark-anchor"></span></p>
+<h2 id="71-la-migracion">7.1. <span style="color: #4f81bd">La migración</span></h2>
+<p><span style="color: #000000">Ahora vamos a portar la aplicación anterior a un entorno Spring / Tomcat:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004EC00000114C474DB74.png" width="630" height="138" style="display:inline-block; margin:4px;width:16.669cm;height:3.651cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EC00000114C474DB74.png" /></td></tr></table>
 
-<p><span style="color: #000000">Partiremos de dos aplicaciones ya existentes. Utilizaremos:</span></p>
+<p><span style="color: #000000">Nos basaremos en dos aplicaciones ya escritas. Utilizaremos:</span></p>
 <ul>
-  <li><span style="color: #000000">las capas [DAO] y [JPA] de la versión 02 de JSF / Spring,</span>
+  <li><span style="color: #000000">las capas [DAO] y [JPA] de la version 02 JSF / Spring,</span>
   </li>
-  <li><span style="color: #000000">la capa [web] / Primefaces de la versión 03 de PF / EJB,</span>
+  <li><span style="color: #000000">la capa [web] / Primefaces de la version 03 PF / EJB,</span>
   </li>
-  <li><span style="color: #000000">los archivos de configuración de Spring de la versión 02</span>
+  <li><span style="color: #000000">los archivos de configuración de Spring de la version 02</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">Aquí estamos realizando una tarea similar a la que se llevó a cabo para portar la aplicación JSF2 / EJB / Glassfish a un entorno JSF2 / Spring Tomcat. Por lo tanto, daremos menos explicaciones. Si es necesario, el lector puede consultar esa portabilidad.</span></p>
-<p><span style="color: #000000">Estamos colocando todos los proyectos necesarios para la migración en una nueva carpeta [rdvmedecins-pf-spring] [1]:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000502000001469013A6A3.png" width="641" height="163" style="display:inline-block; margin:4px;width:16.96cm;height:4.313cm;" class="odt-zoomable" data-zoom-src="images/1000000000000502000001469013A6A3.png" /></td></tr></table>
+<p><span style="color: #000000">Estamos realizando aquí un trabajo similar al que se llevó a cabo para portar la aplicación JSF2 / EJB / Glassfish a un entorno JSF2 / Spring Tomcat. Por lo tanto, daremos menos explicaciones. El lector puede, si lo necesita, consultar esa adaptación.</span></p>
+<p><span style="color: #000000">Colocamos todos los proyectos necesarios para la adaptación en una nueva carpeta [rdvmedecins-pf-spring] [1]:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000502000001469013A6A3.png" width="641" height="163" style="display:inline-block; margin:4px;width:16.96cm;height:4.313cm;" class="odt-zoomable" data-zoom-src="images/1000000000000502000001469013A6A3.png" /></td></tr></table>
 
-<ul>
-  <li><span style="color: #000000">[mv-rdvmedecins-spring-dao-jpa]: las capas [DAO] y [JPA] de la versión 02 de JSF/Spring,</span>
+<ol>
+  <li><span style="color: #000000">[mv-rdvmedecins-spring-dao-jpa]: las capas [DAO] y [JPA] de version 02 JSF / Spring,</span>
   </li>
-  <li><span style="color: #000000">[mv-rdvmedecins-spring-metier]: la capa [business] de la versión 02 de JSF/Spring,</span>
+  <li><span style="color: #000000">[mv-rdvmedecins-spring-metier]: la capa [métier] de la version 02 JSF / Spring,</span>
   </li>
-  <li><span style="color: #000000">[mv-rdvmedecins-pf]: la capa [web] de la versión 03 de Primefaces / EJB,</span>
+  <li><span style="color: #000000">[mv-rdvmedecins-pf]: la capa [web] de la version 03 Primefaces / EJB,</span>
   </li>
-  <li><span style="color: #000000">en [2], las cargamos en NetBeans,</span>
+  <li><span style="color: #000000">en [2], las cargamos en Netbeans,</span>
   </li>
   <li><span style="color: #000000">en [3], las dependencias del proyecto web ya no son correctas:</span>
-    <ul>
-      <li><span style="color: #000000">las dependencias de las capas [DAO], [JPA] y [business] deben modificarse para que ahora apunten a los proyectos Spring;</span>
+    <ol>
+      <li><span style="color: #000000">las dependencias en las capas [DAO], [JPA], [métier] deben modificarse para que ahora apunten a los proyectos Spring;</span>
       </li>
-      <li><span style="color: #000000">El servidor GlassFish proporcionaba las bibliotecas JSF. Este ya no es el caso con el servidor Tomcat. Por lo tanto, deben añadirse a las dependencias.</span>
+      <li><span style="color: #000000">el servidor Glassfish proporcionaba las bibliotecas de JSF. Esto ya no es así con el servidor Tomcat. Por lo tanto, hay que añadirlas a las dependencias.</span>
       </li>
-    </ul>
+    </ol>
   </li>
-</ul>
+</ol>
 
 <p><span style="color: #000000">El proyecto [web] evoluciona de la siguiente manera:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001F200000152EA178A8A.png" width="249" height="169" style="display:inline-block; margin:4px;width:6.588cm;height:4.471cm;" class="odt-zoomable" data-zoom-src="images/10000000000001F200000152EA178A8A.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001F200000152EA178A8A.png" width="249" height="169" style="display:inline-block; margin:4px;width:6.588cm;height:4.471cm;" class="odt-zoomable" data-zoom-src="images/10000000000001F200000152EA178A8A.png" /></td></tr></table>
 
 <p><span style="color: #000000">El archivo [pom.xml] de la capa [web] tiene ahora las siguientes dependencias:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
@@ -759,10 +761,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">Aparecen errores. Están causados por las referencias EJB en la capa [web]. Examinemos primero el bean [Application]:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004D4000002B216C33777.png" width="618" height="345" style="display:inline-block; margin:4px;width:16.351cm;height:9.128cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D4000002B216C33777.png" /></td></tr></table>
+<p><span style="color: #000000">Aparecen errores. Se deben a las referencias EJB de la capa [web]. Analicemos primero el bean [Application]:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004D4000002B216C33777.png" width="618" height="345" style="display:inline-block; margin:4px;width:16.351cm;height:9.128cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D4000002B216C33777.png" /></td></tr></table>
 
-<p><span style="color: #000000">Eliminamos todas las líneas que provocan errores debido a paquetes que faltan, renombramos [IMetier] (su nombre en la capa [business] de Spring) como la interfaz [IMetierLocal] y utilizamos Spring para instanciarla:</span></p>
+<p><span style="color: #000000">Eliminamos todas las líneas erróneas debido a paquetes que faltan, renombramos [IMetier] (ese es su nombre en la capa [métier] de Spring) a la interfaz [IMetierLocal] y utilizamos Spring para instanciarla:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> beans;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -774,19 +776,19 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Application {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// business layer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// capa empresarial</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetier metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// errors</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> List&lt;Erreur&gt; erreurs = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;Erreur&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Boolean erreur = </span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Application() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">try</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// instantiation layer [business]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// capa de instanciación [métier]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      ApplicationContext ctx = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ClassPathXmlApplicationContext(</span><span style="color:#2a00ff">&quot;spring-config-metier-dao.xml&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      metier = (IMetier) ctx.getBean(</span><span style="color:#2a00ff">&quot;metier&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    } </span><span style="font-weight:bold;color:#7f0055">catch</span><span style="color:#000000"> (Throwable th) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// we note the error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// observamos el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      erreur = </span><span style="font-weight:bold;color:#7f0055">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      erreurs.add(</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Erreur(th.getClass().getName(), th.getMessage()));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="font-weight:bold;color:#7f0055">while</span><span style="color:#000000"> (th.getCause() != </span><span style="font-weight:bold;color:#7f0055">null</span><span style="color:#000000">) {</span></span></span>
@@ -797,7 +799,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// captadores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Boolean getErreur() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> erreur;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -813,30 +815,30 @@
 </code></pre></div>
 
 <ul>
-  <li><span style="color: #000000">líneas 20-21: instanciación de la capa [business] desde el archivo de configuración de Spring. Este es el archivo utilizado por la capa [business] [1]. Lo copiamos en el proyecto web [2]:</span>
+  <li><span style="color: #000000">líneas 20-21: instanciación de la capa [métier] a partir del archivo de configuración de Spring. Este archivo es el que utilizan las capas [métier] y [1]. Lo copiamos en el proyecto web [2]:</span>
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000033500000156EAF16005.png" width="411" height="171" style="display:inline-block; margin:4px;width:10.862cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/100000000000033500000156EAF16005.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000033500000156EAF16005.png" width="411" height="171" style="display:inline-block; margin:4px;width:10.862cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/100000000000033500000156EAF16005.png" /></td></tr></table>
 
-<ul>
-  <li><span style="color: #000000">líneas 22-31: gestionamos cualquier excepción y guardamos su traza de pila.</span>
+<ol>
+  <li><span style="color: #000000">líneas 22-31: gestionamos una posible excepción y memorizamos su pila.</span>
   </li>
-</ul>
+</ol>
 
-<p><span style="color: #000000">Una vez hecho esto, el bean [Application] ya no presenta ningún error. Ahora veamos el bean [Form] [1], [2]:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004BA000002410D94BAA7.png" width="605" height="288" style="display:inline-block; margin:4px;width:16.007cm;height:7.632cm;" class="odt-zoomable" data-zoom-src="images/10000000000004BA000002410D94BAA7.png" /></td></tr></table>
+<p><span style="color: #000000">Una vez hecho esto, el bean [Application] ya no presenta errores. Veamos ahora los beans [Form], [1] y [2]:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004BA000002410D94BAA7.png" width="605" height="288" style="display:inline-block; margin:4px;width:16.007cm;height:7.632cm;" class="odt-zoomable" data-zoom-src="images/10000000000004BA000002410D94BAA7.png" /></td></tr></table>
 
-<p><span style="color: #000000">Eliminamos todas las líneas erróneas (importaciones y anotaciones) debidas a paquetes que faltan. Esto es suficiente para eliminar todos los errores [3].</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003D70000015BBC20E3FF.png" width="492" height="174" style="display:inline-block; margin:4px;width:13.005cm;height:4.591cm;" class="odt-zoomable" data-zoom-src="images/10000000000003D70000015BBC20E3FF.png" /></td></tr></table>
+<p><span style="color: #000000">Eliminamos todas las líneas erróneas (importaciones y anotaciones) debido a paquetes que faltan. Esto basta para eliminar todos los errores de [3].</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003D70000015BBC20E3FF.png" width="492" height="174" style="display:inline-block; margin:4px;width:13.005cm;height:4.591cm;" class="odt-zoomable" data-zoom-src="images/10000000000003D70000015BBC20E3FF.png" /></td></tr></table>
 
-<p><span style="color: #000000">Además, debemos añadir los métodos getter y setter para el campo </span></p>
+<p><span style="color: #000000">Además, hay que añadir en el código del bean [Form] el getter y el setter del campo </span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// bean Application</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// frijol Aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Application application;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">Algunas de las anotaciones eliminadas de los beans [Application] y [Form] declaraban las clases como beans con un ámbito específico. Ahora, esta configuración se establece en el siguiente archivo [faces-config.xml] [4]:</span></p>
+<p><span style="color: #000000">Algunas de las anotaciones eliminadas en los beans [Application] y [Form] declaraban las clases como beans con un determinado ámbito. Ahora, esta configuración se realiza en el siguiente archivo [faces-config.xml] [4]:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&#x27;1.0&#x27; encoding=&#x27;UTF-8&#x27;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -848,7 +850,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">              </span><span style="color:#808000">xsi:schemaLocation</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-facesconfig_2_0.xsd</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;application&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- message file --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- el archivo de mensajes --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;resource-bundle&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;base-name&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        messages</span></span>
@@ -857,75 +859,75 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;/resource-bundle&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;message-bundle&gt;</span><span style="color:#000000">messages</span><span style="color:#800080">&lt;/message-bundle&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/application&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- the applicationBean bean --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- el frijol applicationBean --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;managed-bean&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-name&gt;</span><span style="color:#000000">applicationBean</span><span style="color:#800080">&lt;/managed-bean-name&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-class&gt;</span><span style="color:#000000">beans.Application</span><span style="color:#800080">&lt;/managed-bean-class&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-scope&gt;</span><span style="color:#000000">application</span><span style="color:#800080">&lt;/managed-bean-scope&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/managed-bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- the bean form --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- la forma de la judía --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;managed-bean&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-name&gt;</span><span style="color:#000000">form</span><span style="color:#800080">&lt;/managed-bean-name&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-class&gt;</span><span style="color:#000000">beans.Form</span><span style="color:#800080">&lt;/managed-bean-class&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-bean-scope&gt;</span><span style="color:#000000">session</span><span style="color:#800080">&lt;/managed-bean-scope&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;managed-property&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;property-name&gt;</span><span style="color:#000000">application</span><span style="color:#800080">&lt;/property-name&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;value&gt;</span><span style="color:#000000">#{applicationBean}</span><span style="color:#800080">&lt;/value&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      &lt;value&gt;#{applicationBean}&lt;/value&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;/managed-property&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/managed-bean&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/faces-config&gt;</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">Normalmente, la migración ha finalizado. Sin embargo, aún quedan algunos detalles por pulir. Podemos intentar ejecutar la aplicación web.</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000059F0000016D53668F45.png" width="661" height="168" style="display:inline-block; margin:4px;width:17.478cm;height:4.433cm;" class="odt-zoomable" data-zoom-src="images/100000000000059F0000016D53668F45.png" /></td></tr></table>
+<p><span style="color: #000000">Normalmente, la migración ha finalizado. Sin embargo, aún nos quedan algunos detalles por resolver. Podemos intentar ejecutar la aplicación web.</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000059F0000016D53668F45.png" width="661" height="168" style="display:inline-block; margin:4px;width:17.478cm;height:4.433cm;" class="odt-zoomable" data-zoom-src="images/100000000000059F0000016D53668F45.png" /></td></tr></table>
 
-<p><span style="color: #000000">Dejaremos que sea el lector quien pruebe esta nueva aplicación. Podemos mejorarla ligeramente para gestionar el caso en el que falle la inicialización del bean [Application]. Sabemos que, en este caso, se han inicializado los siguientes campos:</span></p>
+<p><span style="color: #000000">Dejamos que el lector pruebe esta nueva aplicación. Podemos mejorarla ligeramente para gestionar el caso en el que falle la inicialización del bean [Application]. Sabemos que, en ese caso, se han inicializado los siguientes campos:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// erreurs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> List&lt;Erreur&gt; erreurs = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;Erreur&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Boolean erreur = </span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000">Esta situación se puede gestionar en el método </span><em><span style="color: #000000">init</span></em><span style="color: #000000"> del bean [Form]:</span></p>
+<p><span style="color: #000000">Este caso se puede prever en el método </span><em><span style="color: #000000">init </span></em><span style="color: #000000">del bean [Form]:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">PostConstruct</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> init() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// was the initialization successful?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ¿Ha ido bien la inicialización?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">if</span><span style="color:#000000"> (application.getErreur()) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// retrieve the list of errors</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// recuperar la lista de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      erreurs = application.getErreurs();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// the error view is displayed</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// se muestra la vista de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      setForms(</span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">, </span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">, </span><span style="font-weight:bold;color:#7f0055">true</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// caching doctors and customers</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// médicos y clients se almacenan en caché</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 </code></pre></div>
 
-<ul>
-  <li><span style="color: #000000">línea 5: si el bean [Application] no se ha inicializado,</span>
+<ol>
+  <li><span style="color: #000000">línea 5: si el bean [Application] se ha inicializado incorrectamente,</span>
   </li>
-  <li><span style="color: #000000">línea 7: recuperar la lista de errores,</span>
+  <li><span style="color: #000000">línea 7: se recupera la lista de errores,</span>
   </li>
-  <li><span style="color: #000000">línea 9: y mostrar la página de error.</span>
+  <li><span style="color: #000000">línea 9: y se muestra la página de error.</span>
   </li>
-</ul>
+</ol>
 
-<p><span style="color: #000000">Por lo tanto, si detenemos el SGBD MySQL y reiniciamos la aplicación, ahora vemos la siguiente página:</span></p>
+<p><span style="color: #000000">Así pues, si se detienen los procesos SGBD y MySQL y se reinicia la aplicación, ahora aparece la siguiente página:</span></p>
 <p><img src="images/10000000000005A700000337349F20BB.png" width="670" height="381" style="width:17.729cm;height:10.084cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005A700000337349F20BB.png" /></p>
-<p><a id="refheading10512710005176"></a></p>
+<p><span id="refheading10512710005176" name="refheading10512710005176" class="odt-bookmark-anchor"></span></p>
 <h2 id="72-conclusion">7.2. <span style="color: #4f81bd">Conclusión</span></h2>
-<p><span style="color: #000000">La migración de la aplicación PrimeFaces/EJB/GlassFish a un entorno PrimeFaces/Spring/Tomcat resultó ser sencilla. El problema de fuga de memoria señalado en el estudio de la aplicación JSF/Spring/Tomcat (</span><a href="#fuite-memoire-tomcat"><u><span style="color: #0563c1">Sección 4.3.5</span></u></a><span style="color: #000000">) persiste.</span></p>
+<p><span style="color: #000000">La migración de la aplicación Primefaces / EJB / Glassfish a un entorno Primefaces / Spring / Tomcat resultó sencilla. El problema de la fuga de memoria señalado en el estudio de la aplicación JSF / Spring / Tomcat (apartado</span><a href="aplicacion-de-ejemplo---02-rdvmedecins-jsf2-spring.html#fuite-memoire-tomcat"><u><span style="color: #0563c1"> 4.3.5</span></u></a><span style="color: #000000">) persiste.</span></p>
 <p><span style="color: #000000">Se resolverá de la misma manera.</span></p>
-<p><a id="refheading10512910005176"></a></p>
+<p><span id="refheading10512910005176" name="refheading10512910005176" class="odt-bookmark-anchor"></span></p>
 <h2 id="73-pruebas-con-eclipse">7.3. <span style="color: #4f81bd">Pruebas con Eclipse</span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004DF000000F9D21B989D.png" width="624" height="124" style="display:inline-block; margin:4px;width:16.498cm;height:3.293cm;" class="odt-zoomable" data-zoom-src="images/10000000000004DF000000F9D21B989D.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004DF000000F9D21B989D.png" width="624" height="124" style="display:inline-block; margin:4px;width:16.498cm;height:3.293cm;" class="odt-zoomable" data-zoom-src="images/10000000000004DF000000F9D21B989D.png" /></td></tr></table>
 
-<p><span style="color: #000000">Importamos los proyectos de Maven a Eclipse [1]:</span></p>
+<p><span style="color: #000000">Importamos los proyectos Maven a Eclipse [1]:</span></p>
 <p><span style="color: #000000">Ejecutamos el proyecto web [2].</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004EB00000123F5D48CE2.png" width="630" height="146" style="display:inline-block; margin:4px;width:16.656cm;height:3.851cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EB00000123F5D48CE2.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004EB00000123F5D48CE2.png" width="630" height="146" style="display:inline-block; margin:4px;width:16.656cm;height:3.851cm;" class="odt-zoomable" data-zoom-src="images/10000000000004EB00000123F5D48CE2.png" /></td></tr></table>
 
 <p><span style="color: #000000">Seleccionamos el servidor Tomcat [3]. A continuación, se muestra la página de inicio de la aplicación en el navegador interno de Eclipse [4].</span></p>
 
